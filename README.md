@@ -1,18 +1,5 @@
-## Hi there 👋
-
 <!--
 **abhishekpattar07/abhishekpattar07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
 
 <p align="center">
@@ -23,54 +10,84 @@ Here are some ideas to get you started:
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Abhishek+Pattar;BCA+Student+%7C+Aspiring+Software+Engineer;Full-Stack+Development+%7C+MERN+Stack;Exploring+Artificial+Intelligence+%26+ML" alt="Typing SVG"/>
 </h1>
 
-<br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abhishekpattar07&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://www.linkedin.com/in/abhishek-pattar07/">
+    <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Open to Work"/>
+  </a>
+</p>
 
 <p align="center">
   <a href="#-about-me"><b>About</b></a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#-tech-stack"><b>Tech Stack</b></a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#-achievements--recognition"><b>Achievements</b></a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="#-github-analytics"><b>Analytics</b></a>&nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#-connect-with-me"><b>Connect</b></a>
 </p>
 
-<br>
+---
 
 ## 🔭 About Me
 
+> *"Turning complex problems into elegant, functional software solutions through full-stack engineering and applied AI."*
+
 <div align="center">
 
-| 🎓 Education | 📍 Location | 💼 Status | 🎯 Focus |
+| 🎓 Education | 📍 Location | 💼 Status | 🎯 Core Focus |
 | :--- | :--- | :--- | :--- |
-| **BCA (2024–2027)**<br>A.S. Patil College of Commerce (Autonomous), Vijayapura | 🇮🇳 **Karnataka, India** | 🟢 **Open to Opportunities** | 💻 **Software & AI Development** |
+| **BCA (2024–2027)**<br>BLDEA's A.S. Patil College of Commerce (Autonomous), Vijayapura | 🇮🇳 **Vijayapura, Karnataka** | 🟢 **Open to Internships & Collaborations** | 💻 **Full-Stack (MERN) & AI Engineering** |
 
 </div>
 
 <br>
 
-I am a passionate Bachelor of Computer Applications (BCA) student with a keen interest in **Full-Stack Development (MERN Stack)** and **Artificial Intelligence**. I love turning complex problems into elegant, functional software solutions, participating in hackathons, and continuously improving my engineering skills.
+- 🔭 **Currently Building:** Scalable web applications and AI-driven civic & sustainability tools.
+- 🌱 **Currently Learning:** Advanced MERN architecture, AI agents, and cloud deployment workflows.
+- 👯 **Looking to Collaborate On:** Open-source projects, hackathons, and full-stack software products.
+- 💬 **Ask Me About:** React, Node.js, Python, C#, databases, and rapid hackathon prototyping.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,php,ts" alt="Programming Languages"/>
+<div align="center">
+
+#### **Languages & Core**
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,cs,js,ts,php" alt="Programming Languages"/>
 </p>
 
-### Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" alt="Frontend Tech"/>
+#### **Frontend, Backend & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react,nodejs,mongodb,mysql" alt="Web and Databases"/>
 </p>
 
-### Backend & Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql" alt="Backend and Databases"/>
+#### **Tools & Platforms**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma" alt="Tools"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Antigravity-1E1B4B?style=for-the-badge&logo=rocket&logoColor=A78BFA" alt="Antigravity"/>
 </p>
 
-### Tools, Platforms & Frameworks
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Tools"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Antigravity-0D1117?style=for-the-badge&logo=rocket&logoColor=7C3AED" alt="Antigravity"/>
-</p>
+</div>
+
+---
+
+## 🏆 Achievements & Recognition
+
+<div align="center">
+
+| Year | Event / Competition | Organizer | Recognition |
+| :--- | :--- | :--- | :--- |
+| **2026** | **Invictus — National-Level Fest** *(Reverse Engineering)* | BLDEA's V.P. Dr. P.G. Halakatti CET, Vijayapura | 🥇 **1st Rank** |
+| **2026** | **IEEE GAMEATHON** | IEEE | 🥈 **Second Place** |
+| **2026** | **Hackathon for Human-Centered Design of LLM Interfaces** | IIIT Pune ACM SIGCHI & IIT Bombay ACM SIGCHI | 🏅 **Selected (Top Tier)** |
+| **2025** | **VTU Hackathon** | Visvesvaraya Technological University (VTU) | 🌟 **Top 16 Finalist** *(790+ participants)* |
+| **2025** | **AI Arena 2.0** | BLDEA's V.P. Dr. P.G. Halakatti CET, Vijayapura | 🎖️ **Fourth Place** |
+| **2024** | **National-Level IT Fest (Acumen)** | KLE P.C. Jabin College, Hubballi | 🥈 **Runner-up** |
+
+</div>
 
 ---
 
@@ -86,27 +103,11 @@ I am a passionate Bachelor of Computer Applications (BCA) student with a keen in
 
 ---
 
-## 🏆 Achievements & Recognition
-
-<div align="center">
-
-| Year | Event/Competition | Organizer | Recognition |
-| :--- | :--- | :--- | :--- |
-| **2026** | **IEEE GAMEATHON** | IEEE | **Second Place** |
-| **2026** | **Hackathon for Human-Centered Design of LLM Interfaces** | IIIT Pune ACM SIGCHI & IIT Bombay ACM SIGCHI | **Selected (Top Tier)** |
-| **2025** | **VTU Hackathon** | Visvesvaraya Technological University (VTU) | **Top 16 Finalist** (from 790+ participants) |
-| **2025** | **AI Arena 2.0** | BLDEA's CET, Vijayapura | **Fourth Place** |
-| **2024** | **National-Level IT Fest (Acumen)** | KLE P.C. Jabin College, Hubballi | **Runner-up** |
-
-</div>
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abhishekpattar07&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekpattar07&layout=compact&hide_border=true&theme=radical&langs_count=6" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=abhishekpattar07&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishekpattar07&layout=compact&hide_border=true&theme=radical&langs_count=6" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -128,8 +129,6 @@ I am a passionate Bachelor of Computer Applications (BCA) student with a keen in
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
-
-<br>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4338CA,100:0D1117&height=150&section=footer" width="100%" alt="Footer Banner"/>
